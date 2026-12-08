@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "xgclient",
+  "version": "${version}",
+  "name": "XG CLIENT",
+  "description": "XG CLIENT - green themed lightweight client for mid-range PCs.",
+  "authors": ["XG"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["xg.client.XGClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
