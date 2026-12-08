@@ -16,7 +16,6 @@ import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.client.network.PlayerListEntry;
 import net.minecraft.client.option.CloudRenderMode;
 import net.minecraft.client.option.KeyBinding;
-import net.minecraft.client.option.ParticlesMode;
 import net.minecraft.client.render.RenderTickCounter;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.entity.effect.StatusEffectInstance;
@@ -94,7 +93,6 @@ public class XGClient implements ClientModInitializer {
             mc.options.getViewDistance().setValue(8);
             mc.options.getSimulationDistance().setValue(6);
             mc.options.getEntityDistanceScaling().setValue(0.75);
-            mc.options.getParticles().setValue(ParticlesMode.DECREASED);
             mc.options.getCloudRenderMode().setValue(CloudRenderMode.OFF);
             mc.options.getBiomeBlendRadius().setValue(1);
             mc.options.getMaxFps().setValue(144);
